@@ -2,7 +2,7 @@
   "worlds": [
     {
       "worldId": 1,
-      "worldName": "Graveyard",
+      "worldName": "First Contact",
       "levels": [
         {
           "levelId": "1-1",
@@ -135,7 +135,7 @@
     },
     {
       "worldId": 2,
-      "worldName": "Dark Forest",
+      "worldName": "Escalation Protocol",
       "levels": [
         {
           "levelId": "2-1",
@@ -381,7 +381,7 @@
     },
     {
       "worldId": 3,
-      "worldName": "Cursed City",
+      "worldName": "Breakthrough",
       "levels": [
         {
           "levelId": "3-1",
@@ -786,7 +786,7 @@
     },
     {
       "worldId": 4,
-      "worldName": "Alien Citadel",
+      "worldName": "Final Flight",
       "levels": [
         {
           "levelId": "4-1",
